@@ -1,3 +1,3 @@
 # bozorchaaa
 
-https://bombalarjangi.netlify.app/
+https://bozorchaaa.netlify.app/
